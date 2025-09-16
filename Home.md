@@ -1,6 +1,6 @@
 **# Báo cáo những gì đã học được**
 
-**## 08/09/2025 - Setup Source & Docker**
+# **## 08/09/2025 - Setup Source & Docker**
 - Mục tiêu: Chạy được app lên trang chủ (PHP + MySQL + phpMyAdmin)
 - Các file thực hiện: docker-compose.yml, docker/php/Dockerfile, src/config/web.php, src/config/db.php.
   - docker-compose.yml: Cấu hình 3 dịch vụ PHP, MySQL và phpMyAdmin
@@ -8,7 +8,7 @@
    - db.php: Cấu hình DSN, username, password cho database của dự án
   - web.php: Cấu hình chính của yii2 trong project
 
-**## 09/09/2025 - Auth Controller - Login/Logout**
+# **## 09/09/2025 - Auth Controller - Login/Logout**
 - Mục tiêu: Cấu hình user session, loginUrl, triển khai chức năng đăng nhập/ đăng xuất.
 - Các file thực hiện: src/config/web.php, src/controllers/AuthController.php, src/models/forms/LoginForm.php, src/views/auth/login.php
 - src/config/web.php
@@ -24,7 +24,7 @@
   - Dùng widget ActiveForm để bind dữ liệu kết hợp LoginForm hiển thị lỗi theo trường.
   - Dùng Url::to(['/auth/login']) để sinh URL action theo urlManager.
 
-**## 10/09/2025 - Auth Controller - Register**
+# **## 10/09/2025 - Auth Controller - Register**
 - Mục tiêu: Triển khai chức năng đăng ký.
 - Các file thực hiện: src/controllers/AuthController.php, src/views/auth/register.php, model User xử lý mã hoá mật khẩu.
 - src/controllers/AuthController.php
@@ -35,7 +35,7 @@
 - model User xử lý Encryption mật khẩu
   - Viết thêm hàm beforeSave để trước khi lưu dữ liệu xuống sẽ mã hoá password.
 
-**## 11/09/2025 - UserController**
+# **## 11/09/2025 - UserController**
 - Mục tiêu: CRUD  quản lý người dùng (extends ActiveController).
 - Các file thực hiện: src/controllers/UserController.php, src/config/web.php
 - src/controllers/UserController.php
@@ -45,7 +45,7 @@
   - Cấu hình URL Manager cho REST API
   - urlManager.rules REST: `yii\rest\UrlRule` cho controller `user`, tokens `{id}` = số.
 
-**## 12/09/2025 - UserWebController**
+# **## 12/09/2025 - UserWebController**
 - Mục tiêu: CRUD quản lý người dùng (extends Controller).
 - Các file thực hiện: src/controllers/UserWebController.php, src/config/web.php
 - src/controllers/UserWebController.php
@@ -63,7 +63,7 @@
   - admin/users/<id:\d+>/update → user-web/update
   - admin/users/<id:\d+>/delete → user-web/delete
 
-**## 13/09/2025 - User UI**
+# **## 13/09/2025 - User UI**
 - Mục tiêu: Hoàn thành giao diện quản lý người dùng.
 - Các file thực hiện: src/views/user-web/*
 - src/views/user-web/*
