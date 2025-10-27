@@ -71,3 +71,36 @@
   - _form: Tạo form để dùng chung cho create và update.
   - create/ update: render _form để dùng
   - view: Dùng widget DetailView để hiện thị chi tiết thông tin người dùng
+
+# **15/09/2025 - Viết báo cáo cho ngày 8-13**
+- Mục tiêu: Hoàn thành viết báo cáo cho ngày 8-13.
+
+# **16/09/2025 - Framework Yii2**
+- Mục tiêu: Tìm hiểu thêm về framework Yii2 (Gii,...)
+- Kết quả: Đã tìm hiểu phần Application Structure, Handling Request, Key Concept
+
+# **17/09/2025 - Framework Yii2**
+- Mục tiêu: Tìm hiểu thêm về Working With Databases, Getting Data Form Users
+- Kết quả: 
+  - Đã tìm hiểu phần Working With Databases:
+  + Database Access Object
+  + Query Builder
+  + Active Record
+  + Migrations
+  - Getting Data Form Users:
+  + Database Access Object
+  + Query Builder
+  + Active Record
+  + Migrations 
+
+# **16/09/2025 - Framework Yii2**
+- Mục tiêu: Tìm hiểu thêm về framework Yii2 (Gii,...)
+- Kết quả: Đã tìm hiểu phần Application Structure, Handling Request, Key Concept
+
+# **16/09/2025 - Framework Yii2**
+- Mục tiêu: Tìm hiểu thêm về framework Yii2 (Gii,...)
+- Kết quả: Đã tìm hiểu phần Application Structure, Handling Request, Key Concept
+
+# **16/09/2025 - Framework Yii2**
+- Mục tiêu: Tìm hiểu thêm về framework Yii2 (Gii,...)
+- Kết quả: Đã tìm hiểu phần Application Structure, Handling Request, Key Concept
