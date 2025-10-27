@@ -82,25 +82,147 @@
 # **17/09/2025 - Framework Yii2**
 - Mục tiêu: Tìm hiểu thêm về Working With Databases, Getting Data Form Users
 - Kết quả: 
-  - Đã tìm hiểu phần Working With Databases:
-  + Database Access Object
-  + Query Builder
-  + Active Record
-  + Migrations
-  - Getting Data Form Users:
-  + Database Access Object
-  + Query Builder
-  + Active Record
-  + Migrations 
+  - Đã tìm hiểu phần Working With Databases (Database Access Object, Query Builder, Active Record,Migrations)
+  - Đã tìm hiểu phần Getting Data Form Users (Creating Forms, Validating Input)
 
-# **16/09/2025 - Framework Yii2**
-- Mục tiêu: Tìm hiểu thêm về framework Yii2 (Gii,...)
-- Kết quả: Đã tìm hiểu phần Application Structure, Handling Request, Key Concept
+# **18/09/2025 - Framework Yii2**
+- Mục tiêu: Tìm hiểu thêm về Getting Data Form, Security và Caching
+- Kết quả: 
+  - Đã tìm hiểu phần Getting Data Form Users (Uploading Files, Getting Data for Multiple Models)
+  - Đã tìm hiểu phần Security (Authentication, Authorization, Auth Clients, Best Practices)
+  - Đã tìm hiểu phần Caching (Caching Overview, Data Caching, Fragment Caching, Page Caching)
 
-# **16/09/2025 - Framework Yii2**
-- Mục tiêu: Tìm hiểu thêm về framework Yii2 (Gii,...)
-- Kết quả: Đã tìm hiểu phần Application Structure, Handling Request, Key Concept
+# **19/09/2025 - Framework Yii2**
+- Mục tiêu: Tìm hiểu thêm về RESTful Web Services, Widgets
+- Kết quả: 
+  - Đã tìm hiểu phần RESTful Web Services (Controller, Routing, Authentication, Error Handling)
+  - Đã tìm hiểu phần Widgets (GridView, ListView, DetailView, ActiveForm)
 
-# **16/09/2025 - Framework Yii2**
-- Mục tiêu: Tìm hiểu thêm về framework Yii2 (Gii,...)
-- Kết quả: Đã tìm hiểu phần Application Structure, Handling Request, Key Concept
+# **20/09/2025 - Framework Yii2**
+- Mục tiêu: Tìm hiểu thêm về  Widgets, Testing, Anh Nguyên Training quy trình làm việc
+- Kết quả:
+  - Đã tìm hiểu phần Widgets (Menu, LinkPager, LinkSorter)
+  - Đã tìm hiểu phần Testing (Unit Tests, Fixtures)
+  - Note lại quy trình làm việc được anh Nguyên hướng dẫn
+
+# **22/09/2025 - Setup dự án & Tìm hiểu source code**
+- Công việc: Setup dự án và chạy dự án thành công
+
+# **23/09/2025 - Tìm hiểu source code**
+- Công việc: Đọc file config/web.php và xem router các module. 
+
+# **24/09/2025 - Tìm hiểu source code**
+- Công việc: Học cách sử dụng DomainConst.php kết hợp i18n.
+
+# **25/09/2025 - Xin nghỉ** 
+
+# **26/09/2025 - Tìm hiểu source code**
+- Công việc: Đọc các model report AccountMoneyDailyReportModel, AccountMoneyDetailReportModel, AnalyticAccountingReportModel) 
+
+# **27/09/2025 - Tìm hiểu source code**
+- Công việc: Tìm hiểu ReportModel hoạt động như nào
+
+# **29/09/2025 - Tìm hiểu source code**
+- Công việc: Đọc hai model report AnalyticElectronicLedgerReportMobileModel, AnalyticElectronicLedgerReportModel
+
+# **30/09/2025 - Tìm hiểu source code**
+- Công việc: 
+  - Tiếp tục đọc AnalyticElectronicLedgerReportMobileModel 
+  - AdminRoles: quyền theo vai trò (ROLES_CONFIRM_ARRAY), 
+  - UI mobile, i18n, tìm hiểu ledger.
+
+# **01/10/2025 - Tìm hiểu source code**
+- Công việc:
+  - Tiếp tục đọc AnalyticElectronicLedgerReportMobileModel 
+  - Nắm cách dùng các hằng số (trạng thái, phân loại bệnh nhân, summary, trạng thái xác nhận) 
+  - Các thuộc tính đáng chú ý, cấu hình nhãn i18n 
+  - Bộ khóa lọc và dữ liệu filter
+
+# **02/10/2025 - Tìm hiểu source code**
+- Công việc:
+  - Tiếp tục đọc AnalyticElectronicLedgerReportMobileModel 
+  - Đọc về phần DataProvider và xem dữ liệu trả như thế nào 
+  - Xem tổng hợp theo ngày và tháng
+
+# **03/10/2025 - Tìm hiểu source code**
+- Công việc: Thực hành viết lại report theo ngày và tháng
+
+# **04/10/2025 - Xin nghỉ**
+
+# **06/10/2025 - Xin nghỉ**
+
+# **07/10/2025 - Tìm hiểu source code**
+- Công việc: Xem thêm về các dạng report khác
+
+# **08/10/2025 - Đọc todo issue 3421**
+- Công việc: #3421 - [cod][erp][nkvm] P0901 - Report 1.02
+
+# **09/10/2025 - issue 3421**
+- Công việc: #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Coding
+
+# **10/10/2025 - issue 3421**
+- Công việc: #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Coding
+
+# **11/10/2025 - issue 3421**
+- Công việc: #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Coding
+
+# **13/10/2025 - issue 3421**
+- Công việc: #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Sửa lại theo review
+
+# **14/10/2025 - issue 3421**
+- Công việc: #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Sửa lỗi docker, local
+
+# **15/10/2025 - issue 3421,3422**
+- Công việc: 
+  - #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Sửa lại theo review
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Đọc ToDo
+
+# **16/10/2025 - issue 3421,3422**
+- Công việc: 
+  - #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Sửa lại theo review
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Đọc ToDo
+
+# **17/10/2025 - issue 3421**
+- Công việc: 
+  - #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Sửa lại theo review
+
+# **18/10/2025 - issue 3421**
+- Công việc: 
+  - #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Sửa lỗi mirgrate dữ liệu
+
+# **20/10/2025 - issue 3421**
+- Công việc: 
+  - #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Sửa lỗi mirgrate dữ liệu
+
+# **21/10/2025 - issue 3421,3422**
+- Công việc: 
+  - #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Đợi Review
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Coding
+
+# **22/10/2025 - issue 3421,3422**
+- Công việc: 
+  - #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Sửa lại theo review
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Coding
+
+# **23/10/2025 - issue 3421,3422**
+- Công việc: 
+  - #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Fix Conflict
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Coding
+
+
+# **24/10/2025 - issue 3421,3422**
+- Công việc: 
+  - #3421 - [cod][erp][nkvm] P0901 - Report 1.02 - Hoàn thành
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Coding
+
+# **25/10/2025 - issue 3422**
+- Công việc: 
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Coding
+
+# **27/10/2025 - issue 3422**
+- Công việc: 
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Coding
+
+# **28/10/2025 - issue 3422**
+- Công việc: 
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Coding
