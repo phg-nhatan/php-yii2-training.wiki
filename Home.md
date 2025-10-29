@@ -226,3 +226,7 @@
 # **28/10/2025 - issue 3422**
 - Công việc: 
   - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Coding
+
+# **29/10/2025 - issue 3422**
+- Công việc: 
+  - #3422 - [cod][erp][nkvm] P0901 - Report 1.03 - Coding
